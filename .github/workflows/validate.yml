@@ -20,4 +20,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pipx run ruff check . && pipx run ruff format --check .
+      - run: pipx run ruff==0.17.5 check . && pipx run ruff==0.17.5 format --check .
